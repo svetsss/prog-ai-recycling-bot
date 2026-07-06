@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+.env
+.venv/
+venv/
+
+*.sqlite3
+ptichka_infobot/tmp/
+
+data/
+models/
