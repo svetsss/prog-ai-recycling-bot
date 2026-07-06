@@ -10,5 +10,7 @@ venv/
 *.sqlite3
 ptichka_infobot/tmp/
 
-data/
+data/*
+!data/
+!data/README.md
 models/
